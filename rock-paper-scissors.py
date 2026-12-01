@@ -15,7 +15,7 @@ if player == "rock" and computer == "scissors":
 elif player =="paper" and computer == "rock":
     print ("You win")
 
-elif player == "scissors" and computer == "rock":
+elif player == "scissors" and computer == "paper":
     print ("You win")
 
 elif player == computer:
