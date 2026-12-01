@@ -27,13 +27,13 @@ The player competes against the computer by selecting rock, paper, or scissors. 
 
 ## How to Run the Game
 
-1. Clone or download this repository.
+1. Clone this repository.
 2. Open the project folder in VS Code.
 3. Open the terminal.
 4. Run the following command:
 
 ```bash
-python rock_paper_scissors.py
+python rock_paper_scissors.py #this is in windows , in linux use python3 in place for python
 ```
 
 5. Enter your choice when prompted.
